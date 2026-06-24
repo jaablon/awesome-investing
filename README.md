@@ -59,6 +59,7 @@ First, before you start to invest why not learn a thing or two?
 |[KoyFin](https://www.koyfin.com/)|Investment research tool|
 |[Seeking Alpha](https://seekingalpha.com/)|Some people write their research. Some people pay.|
 |[ROIC.ai](https://www.roic.ai)|Minimalistic financial data for public companies|
+|[Forensic](https://filingfirehose.com/forensic)|Bear-case risk scoring on any US ticker from 3 years of SEC filings (bankruptcy, delisting, restatement, dilution signals) with verifiable accession numbers|
 
 # Insider & Superinvestors portfolios
 
