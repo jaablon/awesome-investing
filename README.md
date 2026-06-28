@@ -49,6 +49,7 @@ First, before you start to invest why not learn a thing or two?
 |[TradingView](https://www.tradingview.com/)|❤️ Want charts ? This is what you need.|
 |[Fastgraph](https://www.fastgraphs.com/)|FAST Graphs is a stock research tool to conduct fundamental stock research|
 |[Finbox](https://finbox.com/)|Stock screener for investors and traders, financial visualizations (US)|
+|[FilingFirehose](https://filingfirehose.com/)|Free per-ticker SEC forensic risk score (LOW/MODERATE/ELEVATED/HIGH) flagging cyber, dilution, restatement, officer departure, and bankruptcy signals from 8-K, 10-K, 10-Q, S-3 filings (US)|
 |[Finviz](https://finviz.com/)|Stock screener for investors and traders, financial visualizations (US)|
 |[Magic Formula Investing](https://www.magicformulainvesting.com/)|Joel Greenblatt's screener from The Little Book That Beats the Market|
 |[Motley Fool](https://www.fool.com/)|Advice for investing beginners and experts as well as important up to date news. "We found 10 stocks better than this. Upgrade now"|
